@@ -16,7 +16,7 @@ dependencies:
   bulmaca_motoru:
     git:
       url: https://github.com/taktemurr-ops/bulmaca-motoru
-      ref: 750d40cb752a843492cf1cee1bd2a7fc2e0a8bf4
+      ref: c1d118a228a0ac0ad6fd149c0bfee5bf0240e10d
 
 dev_dependencies:
   flutter_test:
